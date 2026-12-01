@@ -1,6 +1,10 @@
-# noqeri-bytes
+# Octet ()
 
-Part of the Noqeri project ecosystem.
+**Byte manipulation.**
+
+## Overview
+
+Octet provides safe and convenient operations for working with byte sequences and buffers.
 
 ## License
 
