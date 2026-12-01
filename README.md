@@ -1,4 +1,4 @@
-# Octet ()
+# Octet (noqeri-bytes)
 
 **Byte manipulation.**
 
